@@ -1,0 +1,124 @@
+{
+  "metadata": { "version": "1.0" },
+  "entries": [
+    {
+      "uuid": "AAAAAAAA-1111-1111-1111-AAAAAAAAAA01",
+      "creationDate": "2019-03-15T08:00:00Z",
+      "text": "# 开始了\n这是第一篇日记。\n\n今天创建了这个项目，希望能坚持下去。\n记录生活中的点点滴滴。",
+      "location": { "localityName": "上海市", "placeName": "家" },
+      "weather": { "temperatureCelsius": 18, "conditionsDescription": "晴" }
+    },
+    {
+      "uuid": "AAAAAAAA-1111-1111-1111-AAAAAAAAAA02",
+      "creationDate": "2019-06-20T12:30:00Z",
+      "text": "# 夏天来了\n天气越来越热了，\n坐在窗边能听到蝉鸣。\n一杯冰咖啡，一部老电影，\n就是最好的周末。",
+      "location": { "localityName": "上海市", "placeName": "咖啡馆" },
+      "weather": { "temperatureCelsius": 32, "conditionsDescription": "晴" }
+    },
+    {
+      "uuid": "AAAAAAAA-1111-1111-1111-AAAAAAAAAA03",
+      "creationDate": "2019-09-10T19:00:00Z",
+      "text": "# 秋意\n傍晚的风开始变凉了。\n走在回家的路上，\n闻到了桂花香。\n一年中最舒服的季节到了。",
+      "location": { "localityName": "上海市", "placeName": "衡山路" },
+      "weather": { "temperatureCelsius": 24, "conditionsDescription": "多云" }
+    },
+    {
+      "uuid": "AAAAAAAA-1111-1111-1111-AAAAAAAAAA04",
+      "creationDate": "2020-01-01T00:00:00Z",
+      "text": "# 新年\n2020年了。\n新的十年开始了。\n许个愿吧，\n希望一切都能好起来。",
+      "location": { "localityName": "上海市", "placeName": "外滩" },
+      "weather": { "temperatureCelsius": 5, "conditionsDescription": "阴" }
+    },
+    {
+      "uuid": "AAAAAAAA-1111-1111-1111-AAAAAAAAAA05",
+      "creationDate": "2020-04-15T14:00:00Z",
+      "text": "# 宅\n在家待了一个月。\n学会了做饭，\n看了很多书，\n也想了许多事。\n慢下来也不错。",
+      "location": { "localityName": "上海市", "placeName": "家" },
+      "weather": { "temperatureCelsius": 20, "conditionsDescription": "多云" }
+    },
+    {
+      "uuid": "AAAAAAAA-1111-1111-1111-AAAAAAAAAA06",
+      "creationDate": "2020-08-08T10:00:00Z",
+      "text": "# 夏天\n去了一家新开的书店，\n在角落里发现了一本喜欢的书，\n一下午就这么过去了。\n幸福很简单。",
+      "location": { "localityName": "上海市", "placeName": "某书店" },
+      "weather": { "temperatureCelsius": 35, "conditionsDescription": "晴" }
+    },
+    {
+      "uuid": "AAAAAAAA-1111-1111-1111-AAAAAAAAAA07",
+      "creationDate": "2020-12-25T09:00:00Z",
+      "text": "# 圣诞节\n收到了朋友的礼物，\n是一条围巾。\n虽然不怎么过节，\n但这种被记着的感觉很好。",
+      "location": { "localityName": "上海市", "placeName": "家" },
+      "weather": { "temperatureCelsius": 2, "conditionsDescription": "小雪" }
+    },
+    {
+      "uuid": "AAAAAAAA-1111-1111-1111-AAAAAAAAAA08",
+      "creationDate": "2021-03-20T16:00:00Z",
+      "text": "# 春分\n昼夜等长的一天。\n去公园走了走，\n花开得很好。\n生活也在慢慢变好。",
+      "location": { "localityName": "南京市", "placeName": "玄武湖" },
+      "weather": { "temperatureCelsius": 22, "conditionsDescription": "晴" }
+    },
+    {
+      "uuid": "AAAAAAAA-1111-1111-1111-AAAAAAAAAA09",
+      "creationDate": "2021-07-15T20:00:00Z",
+      "text": "# 随想\n有时候觉得人生像一条河，\n有时湍急，有时平缓。\n我们能做的，\n就是顺流而下，\n看看沿途的风景。",
+      "location": { "localityName": "南京市", "placeName": "家" },
+      "weather": { "temperatureCelsius": 30, "conditionsDescription": "雷阵雨" }
+    },
+    {
+      "uuid": "AAAAAAAA-1111-1111-1111-AAAAAAAAAA10",
+      "creationDate": "2022-02-01T11:00:00Z",
+      "text": "# 春节\n又是一年春节。\n时间过得真快。\n希望新的一年，\n能做成一些真正想做的事。",
+      "location": { "localityName": "南京市", "placeName": "家" },
+      "weather": { "temperatureCelsius": 8, "conditionsDescription": "阴" }
+    },
+    {
+      "uuid": "AAAAAAAA-1111-1111-1111-AAAAAAAAAA11",
+      "creationDate": "2022-06-10T17:00:00Z",
+      "text": "# 六月\n下班路上看到很美很美的晚霞。\n停下来拍了张照。\n有时候美好就在身边，\n只是我们太忙了没看到。",
+      "location": { "localityName": "南京市", "placeName": "路上" },
+      "weather": { "temperatureCelsius": 28, "conditionsDescription": "晴" }
+    },
+    {
+      "uuid": "AAAAAAAA-1111-1111-1111-AAAAAAAAAA12",
+      "creationDate": "2023-04-05T10:00:00Z",
+      "text": "# 思考\n最近在想一个问题：\n什么是真正的自由？\n也许是拥有选择的权利，\n也许是拥有拒绝的勇气。",
+      "location": { "localityName": "南京市", "placeName": "家" },
+      "weather": { "temperatureCelsius": 19, "conditionsDescription": "多云" }
+    },
+    {
+      "uuid": "AAAAAAAA-1111-1111-1111-AAAAAAAAAA13",
+      "creationDate": "2023-08-20T21:00:00Z",
+      "text": "# 深夜\n又失眠了。\n起来倒了杯水，\n坐在窗边看夜景。\n城市的灯光不会熄灭，\n就像生活终究会继续。",
+      "location": { "localityName": "南京市", "placeName": "家" },
+      "weather": { "temperatureCelsius": 26, "conditionsDescription": "晴" }
+    },
+    {
+      "uuid": "AAAAAAAA-1111-1111-1111-AAAAAAAAAA14",
+      "creationDate": "2024-03-01T15:00:00Z",
+      "text": "# 三月\n春天来了。\n出门晒了晒太阳，\n感觉整个人都活过来了。\n冬眠结束，\n该动起来了。",
+      "location": { "localityName": "南京市", "placeName": "公园" },
+      "weather": { "temperatureCelsius": 16, "conditionsDescription": "晴" }
+    },
+    {
+      "uuid": "AAAAAAAA-1111-1111-1111-AAAAAAAAAA15",
+      "creationDate": "2024-10-01T12:00:00Z",
+      "text": "# 国庆\n假期第一天，\n哪儿也没去。\n在家看了一天的书，\n泡了壶茶，\n难得的清静。",
+      "location": { "localityName": "南京市", "placeName": "家" },
+      "weather": { "temperatureCelsius": 23, "conditionsDescription": "多云" }
+    },
+    {
+      "uuid": "AAAAAAAA-1111-1111-1111-AAAAAAAAAA16",
+      "creationDate": "2025-05-20T08:00:00Z",
+      "text": "# 记录\n保持记录的习惯。\n文字是时间的锚点，\n回头看的时候，\n才知道自己走过怎样的路。",
+      "location": { "localityName": "南京市", "placeName": "办公室" },
+      "weather": { "temperatureCelsius": 27, "conditionsDescription": "晴" }
+    },
+    {
+      "uuid": "AAAAAAAA-1111-1111-1111-AAAAAAAAAA17",
+      "creationDate": "2026-01-15T22:00:00Z",
+      "text": "# 新的一年\n深夜写日记。\n窗外很安静。\n感谢过去的自己，\n拥抱未来的可能。\n\n晚安。",
+      "location": { "localityName": "南京市", "placeName": "家" },
+      "weather": { "temperatureCelsius": -2, "conditionsDescription": "晴" }
+    }
+  ]
+}

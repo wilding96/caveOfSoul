@@ -1,0 +1,326 @@
+.game-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+.game-canvas {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  border: 2px solid #3a3a5a;
+  box-shadow: 0 0 40px rgba(80, 60, 200, 0.15);
+}
+
+/* ---------- overlay hint ---------- */
+.ui-overlay {
+  position: absolute;
+  top: calc(50% + 150px);
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  transition: opacity 0.3s;
+}
+.ui-overlay.hidden {
+  opacity: 0;
+}
+
+.overlay-hint {
+  color: #8888aa;
+  font-size: 13px;
+  text-shadow: 0 0 8px rgba(100, 100, 200, 0.4);
+  animation: pulse 2s ease-in-out infinite;
+  white-space: nowrap;
+}
+@keyframes pulse {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
+
+/* ---------- interacting dialog ---------- */
+.interact-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 420px;
+  pointer-events: auto;
+  animation: fadeIn 0.25s ease-out;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translate(-50%, -50%) scale(0.95); }
+  to   { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+}
+
+.interact-dialog {
+  background: rgba(10, 8, 20, 0.95);
+  border: 3px solid #5a4a8a;
+  border-radius: 2px;
+  padding: 20px 22px 16px;
+  font-family: 'Courier New', Courier, monospace;
+  box-shadow:
+    0 0 30px rgba(60, 40, 120, 0.3),
+    inset 0 0 60px rgba(30, 20, 60, 0.3);
+}
+
+.interact-header {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 11px;
+  color: #6a6a8a;
+  letter-spacing: 0.5px;
+}
+.interact-icon {
+  font-size: 14px;
+}
+.interact-loc {
+  margin-left: auto;
+}
+
+.interact-title {
+  font-size: 15px;
+  font-weight: 400;
+  color: #d0c0f0;
+  margin: 0 0 10px;
+  letter-spacing: 1px;
+  border-bottom: 1px solid #2a2a4a;
+  padding-bottom: 8px;
+}
+
+.interact-body {
+  min-height: 180px;
+  margin-bottom: 10px;
+}
+
+.interact-text {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #b8a8d8;
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.interact-more {
+  text-align: center;
+  font-size: 12px;
+  color: #5a5a7a;
+  margin: 10px 0 0;
+  letter-spacing: 2px;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.interact-end {
+  text-align: center;
+  font-size: 11px;
+  color: #4a4a6a;
+  margin: 12px 0 0;
+  letter-spacing: 2px;
+}
+
+.interact-cursor {
+  color: #7a6aaa;
+  animation: blink 0.7s step-end infinite;
+}
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.interact-weather {
+  font-size: 10px;
+  color: #4a4a7a;
+  margin-bottom: 10px;
+}
+
+.interact-footer {
+  border-top: 1px solid #2a2a4a;
+  padding-top: 8px;
+  text-align: center;
+}
+.interact-hint {
+  font-size: 10px;
+  color: #4a4a6a;
+  letter-spacing: 2px;
+  margin-top: 4px;
+}
+
+.interact-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+.interact-page {
+  font-size: 10px;
+  color: #4a4a6a;
+  letter-spacing: 1px;
+}
+.interact-nav-btns {
+  display: flex;
+  gap: 6px;
+}
+.nav-btn {
+  background: rgba(60, 40, 120, 0.25);
+  border: 1px solid #3a3a5a;
+  border-radius: 2px;
+  color: #8888aa;
+  cursor: pointer;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 10px;
+  padding: 3px 8px;
+  letter-spacing: 1px;
+  transition: background 0.15s, border-color 0.15s;
+}
+.nav-btn:hover {
+  background: rgba(80, 60, 160, 0.35);
+  border-color: #5a4a8a;
+  color: #b8a8d8;
+}
+
+/* ---- confirm ---- */
+.confirm-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 140px;
+}
+.confirm-text {
+  font-size: 13px;
+  color: #b8a8d8;
+  margin: 0 0 20px;
+  letter-spacing: 1px;
+}
+.confirm-actions {
+  display: flex;
+  gap: 16px;
+}
+.confirm-btn {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 13px;
+  padding: 6px 24px;
+  border-radius: 2px;
+  cursor: pointer;
+  letter-spacing: 2px;
+  transition: background 0.15s;
+  border: 1px solid #3a3a5a;
+}
+.confirm-yes {
+  background: rgba(60, 40, 120, 0.3);
+  color: #a090d0;
+  border-color: #5a4a8a;
+}
+.confirm-yes:hover {
+  background: rgba(80, 60, 160, 0.5);
+}
+.confirm-no {
+  background: rgba(30, 20, 60, 0.3);
+  color: #6a6a8a;
+}
+.confirm-no:hover {
+  background: rgba(50, 40, 80, 0.4);
+  color: #8888aa;
+}
+
+/* ---- close button in reading footer ---- */
+.interact-close-row {
+  margin-top: 6px;
+}
+.close-btn {
+  background: rgba(60, 40, 120, 0.2);
+  border: 1px solid #3a3a5a;
+  border-radius: 2px;
+  color: #8888aa;
+  cursor: pointer;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 12px;
+  padding: 4px 16px;
+  letter-spacing: 1px;
+  transition: background 0.15s, border-color 0.15s;
+}
+.close-btn:hover {
+  background: rgba(80, 60, 160, 0.35);
+  border-color: #5a4a8a;
+  color: #c8b8e8;
+}
+
+/* ---- prompt dialog (slides up from below) ---- */
+.prompt-overlay {
+  position: absolute;
+  bottom: calc(50% - 160px);
+  left: 50%;
+  transform: translateX(-50%);
+  width: 380px;
+  pointer-events: auto;
+  animation: slideUp 0.3s ease-out;
+}
+@keyframes slideUp {
+  from { opacity: 0; transform: translateX(-50%) translateY(20px); }
+  to   { opacity: 1; transform: translateX(-50%) translateY(0); }
+}
+
+.prompt-dialog {
+  background: rgba(10, 8, 20, 0.95);
+  border: 2px solid #5a4a8a;
+  border-radius: 2px;
+  padding: 16px 20px 14px;
+  font-family: 'Courier New', Courier, monospace;
+  box-shadow: 0 0 24px rgba(60, 40, 120, 0.25);
+  text-align: center;
+}
+.prompt-header {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+  font-size: 11px;
+  color: #6a6a8a;
+  margin-bottom: 8px;
+}
+.prompt-icon { font-size: 14px; }
+.prompt-loc { margin-left: auto; }
+
+.prompt-title {
+  font-size: 15px;
+  font-weight: 400;
+  color: #d0c0f0;
+  margin: 0 0 14px;
+  letter-spacing: 1px;
+}
+
+.prompt-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+.prompt-btn {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 13px;
+  padding: 6px 20px;
+  border-radius: 2px;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: background 0.15s, border-color 0.15s;
+  border: 1px solid #3a3a5a;
+}
+.prompt-enter {
+  background: rgba(60, 40, 120, 0.3);
+  color: #a090d0;
+  border-color: #5a4a8a;
+}
+.prompt-enter:hover {
+  background: rgba(80, 60, 160, 0.5);
+}
+.prompt-leave {
+  background: rgba(30, 20, 60, 0.3);
+  color: #6a6a8a;
+}
+.prompt-leave:hover {
+  background: rgba(50, 40, 80, 0.4);
+  color: #8888aa;
+}
